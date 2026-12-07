@@ -1,11 +1,6 @@
 ## About Me
 
-I am an Information Technology undergraduate (IT-E10) at Hanoi University of Science and Technology (HUST), pursuing a career in AI Engineering.
-
-- Member of BKAI Lab
-- Teaching Assistant at HUST
-- Interested in Machine Learning, Deep Learning, and Large Language Models
-- Programming language: Python
+I am an undergraduate in the DS-AI program at Hanoi University of Science and Technology (HUST), with expected graduation year of 2028. I am pursuing a career in AI Engineering, with interests in NLP and LLMs. I am currently a member of BKAI Lab and a Teaching Assistant at HUST.
 
 ## Projects
 
