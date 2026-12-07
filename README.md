@@ -4,4 +4,4 @@ I am an undergraduate in the DS-AI program at Hanoi University of Science and Te
 
 ## Projects
 
-- [Evidence-Grounded Benchmark for Vietnamese LLMs](https://github.com/ttn-1205/Evidence_Grounded_Bench_ViLLM) — A benchmark for evaluating causal reasoning and evidence grounding in Vietnamese large language models, presented at the HUST Student Scientific Research Conference 2026.
+- [Evidence-Grounded Benchmark for Vietnamese LLMs](https://github.com/ttn-1205/Evidence_Grounded_Bench_ViLLM) - A benchmark for evaluating causal reasoning and evidence grounding in Vietnamese large language models, presented at the HUST Student Scientific Research Conference 2026.
